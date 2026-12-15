@@ -36,7 +36,7 @@ export default function Home() {
                     </div>
                     <div className="font-body text-foreground text-sm">
                       <a
-                        href="https://drive.google.com/file/d/1Pu2OHSg3CwhJiwjyTAhzjqrjALSn2IrZ/view?usp=sharing"
+                        href="https://drive.google.com/file/d/13R1EGWRsBxLFkFbXLgvVDjYb6ABsIjwL/view?usp=sharing"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="h-8 w-30 button-border shadow-md rounded-sm flex flex-row justify-center items-center gap-2"
